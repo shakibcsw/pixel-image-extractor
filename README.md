@@ -197,7 +197,26 @@ All extraction, conversion, and packaging run locally inside your browser—no b
 
 ## 🤝 Contributing
 
-Contributions are welcome! Please review [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) before opening a pull request.
+Contributions are welcome! Please review [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
+
+---
+
+## 📜 Code of Conduct
+
+We are committed to fostering a welcoming and inclusive community. All contributors and participants must adhere to our [Code of Conduct](CODE_OF_CONDUCT.md). Please report any unacceptable behavior to [shakibcsw@gmail.com](mailto:shakibcsw@gmail.com).
+
+---
+
+## 📬 Contact
+
+If you have questions, feedback, feature requests, or need assistance:
+
+- **Maintainer:** Shakib Khan ([@shakibcsw](https://github.com/shakibcsw))
+- **Email:** [shakibcsw@gmail.com](mailto:shakibcsw@gmail.com)
+- **GitHub Repository:** [github.com/shakibcsw/pixel-image-extractor](https://github.com/shakibcsw/pixel-image-extractor)
+- **Issue Tracker:** [github.com/shakibcsw/pixel-image-extractor/issues](https://github.com/shakibcsw/pixel-image-extractor/issues)
+
+---
 
 ## ⚖️ License
 
